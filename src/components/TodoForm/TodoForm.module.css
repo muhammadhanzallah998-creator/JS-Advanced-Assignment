@@ -1,0 +1,95 @@
+.formCard {
+  background: white;
+  padding: 26px;
+  border-radius: 16px;
+  border: 1px solid #eeeef4;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.formCard h3 {
+  font-size: 20px;
+  color: #25243a;
+}
+
+.subtitle {
+  color: #9292a2;
+  font-size: 13px;
+  margin: 8px 0 22px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  margin-bottom: 17px;
+}
+
+.field label {
+  color: #39384c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5e5ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #fafaff;
+  color: #333;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: #6c63ff;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.bottom {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.addBtn {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 14px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 17px;
+  transition: 0.3s;
+}
+
+.addBtn:hover {
+  background: #5148e5;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .bottom {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .addBtn {
+    width: 100%;
+  }
+
+  .formCard {
+    padding: 18px;
+  }
+}

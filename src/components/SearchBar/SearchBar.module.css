@@ -1,0 +1,28 @@
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #e8e8f0;
+  padding: 14px 17px;
+  border-radius: 10px;
+  margin: 25px 0 18px;
+}
+
+.searchBox span {
+  font-size: 24px;
+  color: #89899a;
+}
+
+.searchBox input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+.searchBox:focus-within {
+  border-color: #6c63ff;
+}

@@ -1,0 +1,60 @@
+.container {
+  max-width: 1100px;
+  width: 92%;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+.welcome {
+  margin: 30px 0 20px;
+}
+
+.welcome h1 {
+  font-size: 30px;
+  color: #25243a;
+  font-weight: 800;
+}
+
+.welcome p {
+  color: #9292a2;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.taskSection {
+  margin-top: 35px;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sectionHeading h2 {
+  color: #25243a;
+  font-size: 21px;
+}
+
+.sectionHeading span {
+  background: #f0efff;
+  color: #6c63ff;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 94%;
+  }
+
+  .welcome h1 {
+    font-size: 25px;
+  }
+
+  .taskSection {
+    margin-top: 25px;
+  }
+}

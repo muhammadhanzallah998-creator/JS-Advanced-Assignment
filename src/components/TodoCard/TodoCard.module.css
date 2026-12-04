@@ -1,0 +1,147 @@
+.card {
+  background: white;
+  border: 1px solid #eeeef4;
+  border-radius: 13px;
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  border-color: #dcd9ff;
+}
+
+.taskContent {
+  flex: 1;
+}
+
+.taskHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.taskHeading h3 {
+  font-size: 16px;
+  color: #29283b;
+}
+
+.check {
+  width: 21px;
+  height: 21px;
+  border: 2px solid #c9c8d5;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.checked {
+  background: #16a36a;
+  border-color: #16a36a;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.description {
+  font-size: 13px;
+  color: #89899a;
+  margin: 10px 0 12px 33px;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 33px;
+}
+
+.priority,
+.status {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.high {
+  color: #dc4545;
+  background: #fff0f0;
+}
+
+.medium {
+  color: #c18117;
+  background: #fff7e6;
+}
+
+.low {
+  color: #168c63;
+  background: #e9f9f1;
+}
+
+.status {
+  color: #6c63ff;
+  background: #f0efff;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 9px 12px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.edit {
+  background: #f0efff;
+  color: #6c63ff;
+}
+
+.delete {
+  background: #fff0f0;
+  color: #df4949;
+}
+
+.complete {
+  background: #e9f9f1;
+  color: #168c63;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions button {
+    flex: 1;
+  }
+}
