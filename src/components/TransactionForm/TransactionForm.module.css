@@ -1,0 +1,14 @@
+.panel { background:#fff; border:1px solid #e9edf3; border-radius:17px; padding:21px; box-shadow:0 4px 18px rgba(30,45,70,.025); }
+.heading { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:21px; }
+.heading h2 { margin:0; font-size:17px; }.heading p { margin:6px 0 0; color:#8b95a7; font-size:12px; line-height:1.5; }
+.plus { display:grid; place-items:center; width:32px;height:32px;border-radius:10px;background:#efeeff;color:#5b55d9;font-size:23px; }
+.form { display:flex; flex-direction:column; gap:9px; }
+.form label { font-size:12px; color:#475569; font-weight:700; margin-top:5px; }.form label span {color:#a1a9b6;font-weight:400}
+.form input,.form select,.form textarea { width:100%; border:1px solid #e3e8ef; border-radius:9px; padding:11px 12px; color:#172033; outline:none; background:#fff; font-size:13px; }
+.form input:focus,.form select:focus,.form textarea:focus { border-color:#7771e8; box-shadow:0 0 0 3px #efeeff; }
+.form textarea { resize:vertical; }
+.typeSwitch { display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 7px; }
+.typeButton { padding:10px 5px; border:1px solid #e5e9ef; background:#fff; border-radius:9px; color:#64748b; font-size:12px; font-weight:700; }
+.activeIncome { color:#12845e; background:#eaf8f2; border-color:#bcebd8; }.activeExpense {color:#d34f59;background:#fff0f0;border-color:#ffd1d3}
+.submit { border:0; border-radius:9px; padding:12px; background:#5b55d9; color:white; font-weight:700; font-size:13px; margin-top:9px; }
+.submit:hover {background:#4943c4}.cancel {border:0;background:transparent;color:#64748b;padding:7px;font-size:12px}
